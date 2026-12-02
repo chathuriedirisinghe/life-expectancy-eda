@@ -22,4 +22,4 @@ WHO Life Expectancy dataset (2938 rows, 22 variables)
 - eda_global_health_life_expectancy.ipynb
 
 ## Author
-Dr. Chathuri Edirisinghe
+Chathuri Edirisinghe
